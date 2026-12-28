@@ -9,7 +9,7 @@ export const PROFILE = {
     'Building practical web applications with Java and modern web technologies. Focused on clean code, problem-solving and continuous learning.',
   resumePath: '/Karpagaraman-M-Resume.pdf',
   resumeFileName: 'Karpagaraman-M-Resume.pdf',
-  photo: '/karpagaraman-photo.jpeg?v=3',
+  photo: '/hero-portrait-v2.jpg',
   collegeLogo: '/tkec-logo.jpeg',
   collegeName: 'The Kavery Engineering College',
   location: 'Salem, Tamil Nadu, India',

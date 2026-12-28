@@ -76,28 +76,35 @@ export default function HeroSection({ onOpenContact }) {
             </div>
           </div>
 
-          {/* Right: Integrated Dark Studio Portrait with Neon Lime Corner Accents */}
+          {/* Right: Seamless Background-Removed Portrait with Neon Lime Corner Accents */}
           <div className="animate-fade-up animate-delay-2 flex justify-center lg:col-span-5 lg:justify-end">
-            <div className="relative w-72 sm:w-80 lg:w-[340px]">
-              <div className="relative aspect-square w-full rounded-sm border border-border-subtle/80 bg-surface">
+            <div className="relative w-72 sm:w-80">
+              <div className="relative aspect-[3/4] w-full">
+                {/* Neon Lime Corner Accents */}
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute -right-2 -top-2 h-9 w-9 border-r-2 border-t-2 border-primary"
+                  className="pointer-events-none absolute -right-2 -top-2 z-10 h-9 w-9 border-r-2 border-t-2 border-primary"
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-2 -left-2 h-9 w-9 border-b-2 border-l-2 border-primary"
+                  className="pointer-events-none absolute -bottom-2 -left-2 z-10 h-9 w-9 border-b-2 border-l-2 border-primary"
                 />
 
-                <div className="relative h-full w-full overflow-hidden rounded-sm bg-surface">
+                <div className="relative h-full w-full">
                   <img
                     src={PROFILE.photo}
                     alt={`Portrait of ${PROFILE.name}`}
                     className="block h-full w-full object-cover object-top"
+                    style={{
+                      WebkitMaskImage:
+                        'radial-gradient(ellipse 76% 84% at 50% 42%, #000 50%, transparent 96%)',
+                      maskImage:
+                        'radial-gradient(ellipse 76% 84% at 50% 42%, #000 50%, transparent 96%)',
+                    }}
                   />
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 shadow-[inset_0_-48px_48px_-12px_#0D0D12]"
+                    className="pointer-events-none absolute inset-0 shadow-[inset_0_-64px_56px_-8px_#0D0D12]"
                   />
                 </div>
               </div>

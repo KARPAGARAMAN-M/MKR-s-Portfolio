@@ -1,85 +1,134 @@
-import { ExternalLink, Github } from 'lucide-react'
+import { Cloud, Code2, ExternalLink, FileText, Github } from 'lucide-react'
 import { PROJECTS } from '../data/portfolio'
+
+const PROJECT_ICONS = {
+  code: Code2,
+  file: FileText,
+  cloud: Cloud,
+}
 
 export default function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="mx-auto max-w-[1280px] px-5 py-8 sm:px-7 sm:py-10 lg:px-10 lg:py-11"
+      className="relative w-full border-t border-border-subtle bg-surface-alt"
     >
-      <div className="mb-5">
-        <h2 className="text-[22px] font-bold uppercase tracking-[-0.02em] text-neutral-950 sm:text-[26px]">
-          <span className="mr-2 font-mono text-[16px] font-semibold text-neutral-400 sm:text-[18px]">
-            04 /
-          </span>
-          Projects
-        </h2>
-        <p className="mt-1 text-[15px] text-neutral-600 sm:text-[15.5px]">
-          Practical software applications and academic projects.
-        </p>
-      </div>
+      <div className="relative mx-auto max-w-6xl px-6 py-12 md:px-12 md:py-16">
+        {/* Subtle background section number 03 */}
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute right-12 top-8 hidden select-none font-display text-[56px] font-bold leading-none text-border-subtle md:block"
+        >
+          03
+        </span>
 
-      <div className="space-y-4">
-        {PROJECTS.map((project) => (
-          <article
-            key={project.index}
-            className="group rounded-xl border border-neutral-200 bg-neutral-50/60 p-5 transition-colors duration-200 hover:border-neutral-400 hover:bg-neutral-50 sm:p-6 lg:p-7"
-          >
-            <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-center lg:gap-8">
-              <div className="min-w-0 flex-1">
-                <h3 className="text-[17px] font-bold uppercase leading-[1.3] tracking-[-0.015em] text-neutral-950 sm:text-[19px] lg:text-[20px]">
-                  <span className="mr-2 font-mono text-[15px] font-semibold text-neutral-400 sm:text-[16px]">
-                    {project.index} /
-                  </span>
-                  {project.title}
-                </h3>
+        <div className="flex flex-col gap-8">
+          <div className="flex flex-col items-center gap-1.5 text-center">
+            <span className="font-label text-[12px] font-semibold uppercase tracking-[1.2px] text-primary">
+              My Work
+            </span>
+            <h2 className="font-headline text-[32px] font-bold uppercase leading-[1.08] tracking-[0.4px] text-on-surface md:text-[40px]">
+              Featured <span className="text-primary">Projects</span>
+            </h2>
+            <p className="max-w-md font-body text-[14px] leading-[20px] text-secondary">
+              Projects I have worked on which showcase my skills and interests.
+            </p>
+          </div>
 
-                <p className="mt-2.5 max-w-[780px] text-[15px] leading-[1.68] text-neutral-600 sm:text-[16px]">
-                  {project.description}
-                </p>
+          <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">
+            {PROJECTS.map((project) => {
+              const Icon = PROJECT_ICONS[project.icon] || Code2
+              return (
+                <article
+                  key={project.index}
+                  className={`flex flex-col justify-between gap-4 rounded-sm border border-border-subtle bg-surface-card p-6 transition-colors duration-150 hover:border-primary/50 ${
+                    project.spanFull ? 'lg:col-span-2' : ''
+                  }`}
+                >
+                  <div className="flex flex-col gap-4">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-xs border border-border-subtle bg-surface text-primary">
+                        <Icon className="h-[18px] w-[18px]" strokeWidth={1.75} />
+                      </span>
+                      <span className="rounded-xs border border-border-subtle bg-surface px-2.5 py-1 font-label text-[12px] font-medium uppercase tracking-[0.5px] text-primary">
+                        {project.category}
+                      </span>
+                    </div>
 
-                {project.technologies && project.technologies.length > 0 && (
-                  <ul className="mt-4 flex flex-wrap gap-2">
-                    {project.technologies.map((tech) => (
-                      <li
-                        key={tech}
-                        className="rounded-md border border-neutral-200 bg-white px-3 py-1.5 font-mono text-[12.5px] font-medium text-neutral-800"
-                      >
-                        {tech}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <h3 className="font-headline text-[24px] font-bold uppercase leading-[1.12] tracking-[0.2px] text-on-surface">
+                        <span className="mr-1.5 text-secondary">{project.index} ·</span>
+                        {project.title}
+                      </h3>
 
-              {/* Right-aligned action buttons / status badge */}
-              <div className="flex shrink-0 flex-wrap items-center gap-2.5 lg:flex-col lg:items-end">
-                {project.links && project.links.length > 0 ? (
-                  project.links.map((link) => (
-                    <a
-                      key={link.label}
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-md border border-neutral-300 bg-white px-4.5 py-2.5 text-[13.5px] font-medium text-neutral-900 transition-colors duration-200 hover:border-neutral-950 hover:bg-neutral-950 hover:text-white"
-                    >
-                      {link.type === 'github' ? (
-                        <Github className="h-4 w-4" strokeWidth={1.6} />
-                      ) : (
-                        <ExternalLink className="h-4 w-4" strokeWidth={1.6} />
+                      {project.status && (
+                        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-xs border border-primary bg-primary/15 px-2.5 py-0.5 font-label text-[11px] font-semibold uppercase tracking-[1px] text-primary">
+                          <span
+                            className="h-1.5 w-1.5 rounded-full bg-primary"
+                            aria-hidden="true"
+                          />
+                          {project.status}
+                        </span>
                       )}
-                      <span>{link.label}</span>
-                    </a>
-                  ))
-                ) : project.status ? (
-                  <span className="inline-flex items-center rounded-md border border-neutral-200 bg-white px-4 py-2 font-mono text-[12.5px] font-semibold uppercase tracking-[0.05em] text-neutral-700">
-                    {project.status}
-                  </span>
-                ) : null}
-              </div>
-            </div>
-          </article>
-        ))}
+                    </div>
+
+                    <p className="max-w-[72ch] font-body text-[14.5px] leading-[22px] text-secondary">
+                      {project.description}
+                    </p>
+
+                    <ul
+                      className={`font-body text-[14px] text-secondary ${
+                        project.spanFull
+                          ? 'flex flex-wrap gap-x-6 gap-y-2'
+                          : 'flex flex-col gap-1.5'
+                      }`}
+                    >
+                      {project.highlights.map((item) => (
+                        <li key={item} className="flex items-center gap-2">
+                          <span
+                            className="h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
+                            aria-hidden="true"
+                          />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {project.links && project.links.length > 0 && (
+                    <div className="flex flex-wrap items-center gap-2.5 border-t border-border-subtle pt-4">
+                      {project.links.map((link) =>
+                        link.type === 'external' ? (
+                          <a
+                            key={link.label}
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-sm bg-primary px-3.5 py-1.5 font-label text-[12px] font-semibold uppercase tracking-[0.5px] text-on-primary transition-opacity duration-150 hover:opacity-90"
+                          >
+                            <span>{link.label}</span>
+                            <ExternalLink className="h-[13px] w-[13px]" strokeWidth={2} />
+                          </a>
+                        ) : (
+                          <a
+                            key={link.label}
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-sm border border-border-subtle bg-surface px-3.5 py-1.5 font-label text-[12px] font-medium uppercase tracking-[0.5px] text-on-surface transition-colors duration-150 hover:border-primary hover:text-primary"
+                          >
+                            <Github className="h-[13px] w-[13px]" strokeWidth={1.75} />
+                            <span>{link.label}</span>
+                          </a>
+                        ),
+                      )}
+                    </div>
+                  )}
+                </article>
+              )
+            })}
+          </div>
+        </div>
       </div>
     </section>
   )

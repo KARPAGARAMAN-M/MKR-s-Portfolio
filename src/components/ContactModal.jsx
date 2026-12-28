@@ -51,7 +51,7 @@ export default function ContactModal({ isOpen, onClose }) {
 
   return (
     <div
-      className="animate-backdrop-in fixed inset-0 z-[100] flex items-center justify-center bg-neutral-950/40 p-4 sm:p-6"
+      className="animate-backdrop-in fixed inset-0 z-[100] flex items-center justify-center bg-black/70 p-4 sm:p-6"
       onClick={onClose}
       role="presentation"
     >
@@ -60,20 +60,20 @@ export default function ContactModal({ isOpen, onClose }) {
         aria-modal="true"
         aria-labelledby="contact-modal-title"
         aria-describedby="contact-modal-description"
-        className="animate-modal-in relative w-full max-w-[440px] rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm sm:p-7"
+        className="animate-modal-in relative w-full max-w-[440px] rounded-sm border border-border-subtle bg-surface-card p-6 sm:p-7"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
           <div>
             <h2
               id="contact-modal-title"
-              className="text-[22px] font-bold tracking-[-0.025em] text-neutral-950 sm:text-[24px]"
+              className="font-headline text-[30px] font-bold uppercase leading-none tracking-[0.3px] text-on-surface"
             >
-              Let&apos;s Connect
+              Let&apos;s <span className="text-primary">Connect</span>
             </h2>
             <p
               id="contact-modal-description"
-              className="mt-1 text-[14.5px] leading-[1.5] text-neutral-600"
+              className="mt-2 font-body text-[14px] leading-[20px] text-secondary"
             >
               Choose your preferred way to reach me.
             </p>
@@ -83,9 +83,9 @@ export default function ContactModal({ isOpen, onClose }) {
             type="button"
             onClick={onClose}
             aria-label="Close contact dialog"
-            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-neutral-200 text-neutral-600 transition-colors hover:border-neutral-950 hover:text-neutral-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+            className="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-sm border border-border-subtle bg-surface text-secondary transition-colors duration-150 hover:border-primary hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
-            <X className="h-4.5 w-4.5" strokeWidth={1.6} />
+            <X className="h-[18px] w-[18px]" strokeWidth={1.75} />
           </button>
         </div>
 
@@ -99,25 +99,25 @@ export default function ContactModal({ isOpen, onClose }) {
                   target={option.external ? '_blank' : undefined}
                   rel={option.external ? 'noopener noreferrer' : undefined}
                   onClick={onClose}
-                  className="group flex items-center justify-between gap-4 rounded-xl border border-neutral-200 bg-neutral-50/70 px-4 py-3.5 transition-colors duration-200 hover:border-neutral-950 hover:bg-neutral-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+                  className="group flex items-center justify-between gap-4 rounded-sm border border-border-subtle bg-surface px-4 py-3.5 transition-colors duration-150 hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                 >
                   <div className="flex min-w-0 items-center gap-3.5">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-800 transition-colors duration-200 group-hover:border-neutral-950 group-hover:bg-neutral-950 group-hover:text-white">
-                      <Icon className="h-4.5 w-4.5" strokeWidth={1.6} />
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xs border border-border-subtle bg-surface-card text-primary transition-colors duration-150 group-hover:border-primary group-hover:bg-primary group-hover:text-on-primary">
+                      <Icon className="h-[18px] w-[18px]" strokeWidth={1.75} />
                     </div>
                     <div className="min-w-0">
-                      <p className="text-[15px] font-semibold text-neutral-950">
+                      <p className="font-title text-[15px] font-semibold text-on-surface">
                         {option.label}
                       </p>
-                      <p className="truncate text-[13px] text-neutral-500">
+                      <p className="truncate font-body text-[13px] text-secondary">
                         {option.subtitle}
                       </p>
                     </div>
                   </div>
 
                   <ArrowUpRight
-                    className="h-4 w-4 shrink-0 text-neutral-400 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-neutral-950"
-                    strokeWidth={1.6}
+                    className="h-4 w-4 shrink-0 text-secondary transition-transform duration-150 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
+                    strokeWidth={1.75}
                   />
                 </a>
               </li>
@@ -128,4 +128,3 @@ export default function ContactModal({ isOpen, onClose }) {
     </div>
   )
 }
-

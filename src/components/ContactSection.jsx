@@ -1,4 +1,4 @@
-import { ArrowRight, FileText, Github, Linkedin, Mail } from 'lucide-react'
+import { ArrowRight, Github, Linkedin } from 'lucide-react'
 import { PROFILE } from '../data/portfolio'
 
 export default function ContactSection({ onOpenContact }) {
@@ -6,83 +6,72 @@ export default function ContactSection({ onOpenContact }) {
     <>
       <section
         id="contact"
-        className="mx-auto max-w-[1280px] px-5 pb-12 pt-8 sm:px-7 sm:pt-10 lg:px-10 lg:pt-11"
+        className="w-full border-t border-border-subtle bg-surface-alt"
       >
-        <h2 className="mb-5 text-[22px] font-bold uppercase tracking-[-0.02em] text-neutral-950 sm:text-[26px]">
-          <span className="mr-2 font-mono text-[16px] font-semibold text-neutral-400 sm:text-[18px]">
-            07 /
-          </span>
-          Contact
-        </h2>
+        <div className="mx-auto max-w-6xl px-6 py-12 md:px-12">
+          <div className="flex flex-col justify-between gap-6 rounded-sm border border-border-subtle bg-surface-card p-7 sm:p-8 lg:flex-row lg:items-center">
+            <div className="flex max-w-xl flex-col gap-1.5">
+              <h2 className="font-headline text-[32px] font-bold uppercase leading-[1.08] tracking-[0.4px] text-on-surface md:text-[40px]">
+                Let&apos;s Work <span className="text-primary">Together</span>
+              </h2>
+              <p className="font-body text-[15px] leading-[24px] text-secondary">
+                Have an opportunity or a project in mind? I&apos;d be happy to connect.
+              </p>
+            </div>
 
-        {/* Signature connect banner card */}
-        <div className="flex flex-col justify-between gap-7 rounded-2xl border border-neutral-200 bg-neutral-50 p-6 sm:p-8 lg:flex-row lg:items-center lg:p-9">
-          <div>
-            <h3 className="max-w-[580px] text-[24px] font-bold leading-[1.2] tracking-[-0.025em] text-neutral-950 sm:text-[30px] lg:text-[32px]">
-              Have an opportunity or a project in mind?
-            </h3>
-            <p className="mt-2 text-[15.5px] text-neutral-600 sm:text-[16.5px]">
-              I&apos;d be happy to connect.
-            </p>
-
-            {/* Contact chip links */}
-            <div className="mt-5 flex flex-wrap gap-2.5">
-              <a
-                href={`mailto:${PROFILE.contact.email}`}
-                className="inline-flex items-center gap-2 rounded-md border border-neutral-200 bg-white px-4 py-2.5 text-[13.5px] font-medium text-neutral-800 transition-colors hover:border-neutral-950 hover:text-neutral-950 sm:text-[14px]"
+            <div className="flex flex-wrap items-center gap-3.5">
+              <button
+                type="button"
+                onClick={onOpenContact}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-sm bg-primary px-6 py-3 font-label text-[13px] font-semibold uppercase tracking-[0.4px] text-on-primary transition-opacity duration-150 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
-                <Mail className="h-4 w-4 text-neutral-500" strokeWidth={1.6} />
-                <span>{PROFILE.contact.email}</span>
-              </a>
+                <span>Get in Touch</span>
+                <ArrowRight className="h-4 w-4" strokeWidth={2} />
+              </button>
 
               <a
                 href={PROFILE.contact.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md border border-neutral-200 bg-white px-4 py-2.5 text-[13.5px] font-medium text-neutral-800 transition-colors hover:border-neutral-950 hover:text-neutral-950 sm:text-[14px]"
+                className="inline-flex items-center gap-2 rounded-sm border border-border-subtle bg-surface px-6 py-3 font-label text-[13px] font-semibold uppercase tracking-[0.4px] text-on-surface transition-colors duration-150 hover:border-primary hover:text-primary"
               >
-                <Linkedin className="h-4 w-4 text-neutral-500" strokeWidth={1.6} />
-                <span>LinkedIn</span>
-              </a>
-
-              <a
-                href={PROFILE.contact.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md border border-neutral-200 bg-white px-4 py-2.5 text-[13.5px] font-medium text-neutral-800 transition-colors hover:border-neutral-950 hover:text-neutral-950 sm:text-[14px]"
-              >
-                <Github className="h-4 w-4 text-neutral-500" strokeWidth={1.6} />
-                <span>GitHub</span>
-              </a>
-
-              <a
-                href={PROFILE.resumePath}
-                download={PROFILE.resumeFileName}
-                className="inline-flex items-center gap-2 rounded-md border border-neutral-200 bg-white px-4 py-2.5 text-[13.5px] font-medium text-neutral-800 transition-colors hover:border-neutral-950 hover:text-neutral-950 sm:text-[14px]"
-              >
-                <FileText className="h-4 w-4 text-neutral-500" strokeWidth={1.6} />
-                <span>Resume (PDF)</span>
+                <Linkedin className="h-4 w-4" strokeWidth={1.75} />
+                <span>Connect on LinkedIn</span>
               </a>
             </div>
           </div>
-
-          <button
-            type="button"
-            onClick={onOpenContact}
-            className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-md bg-neutral-950 px-6 py-3.5 text-[14.5px] font-medium text-white transition-colors duration-200 hover:bg-neutral-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
-          >
-            <span>Get In Touch</span>
-            <ArrowRight className="h-4 w-4" strokeWidth={1.7} />
-          </button>
         </div>
       </section>
 
-      <footer className="mx-auto max-w-[1280px] border-t border-neutral-200 px-5 py-7 sm:px-7 lg:px-10">
-        <div className="flex flex-col items-start justify-between gap-2 text-[13.5px] text-neutral-600 sm:flex-row sm:items-center">
-          <p>
-            © 2026 <span className="font-semibold text-neutral-950">{PROFILE.nameUpper}</span> — {PROFILE.roleTitle}
+      <footer className="w-full border-t border-border-subtle bg-surface">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-6 py-6 sm:flex-row sm:items-center md:px-12">
+          <p className="font-label text-[12px] font-medium uppercase tracking-[0.5px] text-secondary">
+            {PROFILE.nameUpper} · {PROFILE.roleTitle}
           </p>
-          <p className="font-mono text-[12.5px] text-neutral-500">{PROFILE.collegeName} · 2027</p>
+
+          <div className="flex items-center gap-5">
+            <a
+              href={PROFILE.contact.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+              className="text-secondary transition-colors duration-150 hover:text-primary"
+            >
+              <Linkedin className="h-4 w-4" strokeWidth={1.6} />
+            </a>
+            <a
+              href={PROFILE.contact.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
+              className="text-secondary transition-colors duration-150 hover:text-primary"
+            >
+              <Github className="h-4 w-4" strokeWidth={1.6} />
+            </a>
+            <span className="font-label text-[12px] tabular-nums text-secondary">
+              © 2026
+            </span>
+          </div>
         </div>
       </footer>
     </>

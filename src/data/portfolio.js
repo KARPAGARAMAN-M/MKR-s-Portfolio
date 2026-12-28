@@ -1,31 +1,28 @@
 export const PROFILE = {
+  brandMark: 'KARPAGARAMAN',
   name: 'Karpagaraman M',
   nameUpper: 'KARPAGARAMAN M',
-  roleLine1: 'JAVA',
-  roleLine2: 'DEVELOPER',
-  roleTitle: 'Java Developer',
-  department: 'Computer Science & Engineering',
-  graduationYear: '2027',
-  availability: 'OPEN TO INTERNSHIP & FULL-TIME OPPORTUNITIES',
+  subtitle: 'CSE Student  |  Aspiring Java Full Stack Developer',
+  roleTitle: 'Java Full Stack Developer',
+  availability: 'Available for Opportunities',
   heroIntro:
-    'Building practical web applications with Java and modern web technologies. Focused on writing clean code, solving problems and continuously improving as a developer.',
-  heroHighlights: ['Java', 'Spring Boot', 'React.js', 'MySQL'],
+    'Building practical web applications with Java and modern web technologies. Focused on clean code, problem-solving and continuous learning.',
   resumePath: '/Karpagaraman-M-Resume.pdf',
   resumeFileName: 'Karpagaraman-M-Resume.pdf',
-  photo: '/karpagaraman-photo.jpeg?v=2',
+  photo: '/hero-portrait-dark.jpg',
   collegeLogo: '/tkec-logo.jpeg',
   collegeName: 'The Kavery Engineering College',
+  location: 'Salem, Tamil Nadu, India',
   aboutParagraphs: [
     "I'm Karpagaraman M, a Computer Science and Engineering student at The Kavery Engineering College, graduating in 2027.",
     'I am interested in Java development and building practical software applications. My current focus is on Core Java, Spring Boot, SQL and modern frontend technologies.',
     'I enjoy learning through hands-on projects, understanding how applications work and improving my problem-solving skills.',
   ],
-  aboutDetails: [
-    { label: 'Name', value: 'Karpagaraman M' },
-    { label: 'Education', value: 'B.E. Computer Science and Engineering' },
-    { label: 'Institution', value: 'The Kavery Engineering College' },
-    { label: 'Graduation', value: '2027' },
-    { label: 'Primary Interest', value: 'Java Full Stack Development' },
+  aboutInfoCards: [
+    { label: 'Name', value: 'Karpagaraman M', icon: 'user' },
+    { label: 'Email', value: 'karpagaraman1605@gmail.com', icon: 'mail' },
+    { label: 'Location', value: 'Salem, Tamil Nadu, India', icon: 'location' },
+    { label: 'Career Interest', value: 'Java Full Stack Development', icon: 'graduation' },
   ],
   contact: {
     email: 'karpagaraman1605@gmail.com',
@@ -36,61 +33,35 @@ export const PROFILE = {
 }
 
 export const NAV_LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Education', href: '#education' },
+  { id: 'home', label: 'Home', href: '#home' },
+  { id: 'about', label: 'About', href: '#about' },
+  { id: 'skills', label: 'Skills', href: '#skills' },
+  { id: 'projects', label: 'Projects', href: '#projects' },
+  { id: 'experience', label: 'Experience', href: '#experience' },
+  { id: 'education', label: 'Education', href: '#education' },
+  { id: 'contact', label: 'Contact', href: '#contact' },
 ]
 
-export const EDUCATION = {
-  degree: 'B.E. Computer Science and Engineering',
-  institution: 'The Kavery Engineering College',
-  location: 'Salem, Tamil Nadu',
-  graduation: 'May 2027',
-  logo: '/tkec-logo.jpeg',
-}
-
-export const QUICK_FACTS = [
-  { value: '2027', label: 'B.E. CSE Graduation', icon: 'graduation' },
-  { value: 'Java Full Stack', label: 'Primary Interest', icon: 'code' },
-  { value: '3 Projects', label: 'Selected Works', icon: 'layers' },
-  { value: '2 Internships', label: 'Industry Experience', icon: 'briefcase' },
-]
-
-export const SKILL_CATEGORIES = [
+export const SKILL_PANELS = [
   {
-    index: 'I',
-    title: 'PROGRAMMING',
-    icon: 'code',
-    items: ['Java', 'JavaScript'],
-  },
-  {
-    index: 'II',
-    title: 'BACKEND',
-    icon: 'server',
+    title: 'JAVA & BACKEND',
+    badge: 'CORE FOCUS',
     items: [
-      'Core Java',
-      'OOP',
-      'Collections',
-      'Exception Handling',
-      'JDBC',
-      'Spring Boot',
-      'REST APIs',
-      'CRUD Operations',
+      { name: 'Java / Core Java', detail: 'OOP · Collections · JDBC' },
+      { name: 'Spring Boot & REST APIs', detail: 'CRUD Operations' },
+      { name: 'Exception Handling', detail: 'Core Java' },
+      { name: 'MySQL & SQL', detail: 'Relational DB' },
     ],
   },
   {
-    index: 'III',
-    title: 'DATABASE',
-    icon: 'database',
-    items: ['MySQL', 'SQL'],
-  },
-  {
-    index: 'IV',
     title: 'FRONTEND & TOOLS',
-    icon: 'wrench',
-    items: ['HTML', 'CSS', 'React.js', 'Git', 'GitHub', 'Maven', 'Postman (Basic)'],
+    badge: 'WEB STACK',
+    items: [
+      { name: 'HTML & CSS', detail: 'Responsive UI' },
+      { name: 'JavaScript & React.js', detail: 'Frontend' },
+      { name: 'Git & GitHub', detail: 'Version Control' },
+      { name: 'Maven & Postman (Basic)', detail: 'Build & API Testing' },
+    ],
   },
 ]
 
@@ -98,9 +69,15 @@ export const PROJECTS = [
   {
     index: '01',
     title: 'CODEJUNC',
+    category: 'Full Stack Platform',
+    icon: 'code',
     description:
       'An online coding practice platform that allows users to write and execute code directly in the browser without unnecessary distractions.',
-    technologies: ['React.js', 'Spring Boot', 'Java', 'Judge0 API'],
+    highlights: [
+      'Frontend: React.js',
+      'Spring Boot, Java, Judge0 API',
+      'Deployed on Vercel & Render',
+    ],
     links: [
       {
         label: 'Live Demo',
@@ -108,7 +85,7 @@ export const PROJECTS = [
         type: 'external',
       },
       {
-        label: 'GitHub',
+        label: 'View Code',
         href: 'https://github.com/KARPAGARAMAN-M',
         type: 'github',
       },
@@ -116,19 +93,28 @@ export const PROJECTS = [
   },
   {
     index: '02',
-    title:
-      'INTELLIGENT ACADEMIC SUPPORT SYSTEM THROUGH CONCEPT-LEVEL EVALUATION AND REMEDIAL LEARNING',
+    title: 'Intelligent Academic Support System',
+    category: 'Academic Project',
+    status: 'IN PROGRESS',
+    icon: 'file',
     description:
       "An academic project focused on concept-level evaluation, identifying students' learning gaps and providing targeted remedial learning.",
-    technologies: ['React.js', 'Python', 'Django', 'PostgreSQL'],
-    status: 'IN PROGRESS',
+    highlights: [
+      'React.js, Python & Django',
+      'PostgreSQL database',
+      'Targeted remedial learning flows',
+    ],
     links: [],
   },
   {
     index: '03',
     title: 'WEATHERHUB',
+    category: 'Web Application',
+    icon: 'cloud',
     description:
       'A responsive weather application that provides users with weather information through a clean and easy-to-use interface.',
+    highlights: ['Responsive UI', 'Deployed on Vercel'],
+    spanFull: true,
     links: [
       {
         label: 'Live Demo',
@@ -136,7 +122,7 @@ export const PROJECTS = [
         type: 'external',
       },
       {
-        label: 'GitHub',
+        label: 'View Code',
         href: 'https://github.com/KARPAGARAMAN-M/WeatherHub',
         type: 'github',
       },
@@ -144,19 +130,25 @@ export const PROJECTS = [
   },
 ]
 
+export const EDUCATION = {
+  degree: 'B.E. Computer Science and Engineering',
+  institution: 'The Kavery Engineering College',
+  status: 'Pursuing Undergraduate Degree',
+  duration: '2023 – 2027',
+  logo: '/tkec-logo.jpeg',
+}
+
 export const EXPERIENCES = [
   {
-    index: 'I',
-    company: 'AALAN INFOTECH',
     role: 'MERN Stack Intern',
-    duration: 'December 2025 – January 2026',
+    company: 'Aalan Infotech',
     location: 'Salem',
+    duration: 'Dec 2025 – Jan 2026',
   },
   {
-    index: 'II',
-    company: 'IMAGECON INDIA',
     role: 'Java Intern',
-    duration: 'July 2025',
+    company: 'Imagecon India',
     location: 'Salem',
+    duration: 'July 2025',
   },
 ]

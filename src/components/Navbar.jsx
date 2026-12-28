@@ -1,118 +1,122 @@
 import { useEffect, useState } from 'react'
-import { ArrowRight, Menu, X } from 'lucide-react'
+import { Download, Menu, X } from 'lucide-react'
 import { NAV_LINKS, PROFILE } from '../data/portfolio'
 
-export default function Navbar({ onOpenContact }) {
+export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
+  const [activeId, setActiveId] = useState('home')
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    const sections = NAV_LINKS.map((l) => document.getElementById(l.id)).filter(Boolean)
+    if (!sections.length) return
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
+        if (visible[0]?.target?.id) {
+          setActiveId(visible[0].target.id)
+        }
+      },
+      { rootMargin: '-30% 0px -55% 0px', threshold: [0.1, 0.35, 0.6] },
+    )
+
+    sections.forEach((sec) => observer.observe(sec))
+    return () => observer.disconnect()
   }, [])
 
-  const handleLinkClick = () => {
-    setMobileOpen(false)
-  }
+  const closeMenu = () => setMobileOpen(false)
 
   return (
-    <header
-      className={`sticky top-0 z-50 w-full bg-white transition-colors duration-200 ${
-        scrolled || mobileOpen ? 'border-b border-neutral-200' : 'border-b border-neutral-100'
-      }`}
-    >
-      <div className="mx-auto flex h-[76px] max-w-[1280px] items-center justify-between gap-4 px-5 sm:px-7 lg:px-10">
-        {/* Left brand + subtle availability micro-line */}
+    <header className="sticky top-0 z-30 w-full border-b border-border-subtle bg-surface">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6 md:px-12">
         <a
-          href="#top"
-          onClick={handleLinkClick}
-          className="group flex flex-col leading-tight"
+          href="#home"
+          onClick={closeMenu}
+          className="shrink-0 font-display text-[24px] font-bold uppercase tracking-wide text-on-surface transition-opacity duration-150 hover:opacity-85"
         >
-          <span className="text-[17px] font-bold tracking-[-0.02em] text-neutral-950 transition-opacity group-hover:opacity-75 sm:text-[18px]">
-            {PROFILE.name}
-          </span>
-          <span className="mt-1 hidden items-center gap-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.05em] text-neutral-500 lg:inline-flex">
-            <span className="h-1.5 w-1.5 rounded-full bg-neutral-950" aria-hidden="true" />
-            {PROFILE.availability}
-          </span>
+          {PROFILE.brandMark}
+          <span className="text-primary">.</span>
         </a>
 
-        {/* Desktop navigation + solid CTA button */}
-        <nav aria-label="Primary navigation" className="hidden items-center gap-7 md:flex">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="editorial-link text-[14.5px] font-medium text-neutral-700 transition-colors hover:text-neutral-950"
-            >
-              {link.label}
-            </a>
-          ))}
+        {/* Desktop navigation */}
+        <nav aria-label="Primary Navigation" className="hidden lg:block">
+          <ul className="flex items-center gap-6">
+            {NAV_LINKS.map((link) => {
+              const isActive = activeId === link.id
+              return (
+                <li key={link.id}>
+                  <a
+                    href={link.href}
+                    aria-current={isActive ? 'page' : undefined}
+                    className={`pb-1 font-label text-[13px] font-semibold uppercase tracking-[0.4px] transition-colors duration-150 ${
+                      isActive
+                        ? 'border-b-2 border-primary text-primary'
+                        : 'text-secondary hover:text-primary'
+                    }`}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              )
+            })}
+          </ul>
+        </nav>
+
+        <div className="flex shrink-0 items-center gap-2.5">
+          <a
+            href={PROFILE.resumePath}
+            download={PROFILE.resumeFileName}
+            className="inline-flex items-center gap-2 rounded-sm bg-primary px-4 py-2 font-label text-[13px] font-semibold uppercase tracking-[0.4px] text-on-primary transition-opacity duration-150 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            <Download className="h-[15px] w-[15px]" strokeWidth={2} />
+            <span className="hidden sm:inline">Download CV</span>
+            <span className="sm:hidden">CV</span>
+          </a>
 
           <button
             type="button"
-            onClick={onOpenContact}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-md bg-neutral-950 px-4.5 py-2.5 text-[14px] font-medium text-white transition-colors duration-200 hover:bg-neutral-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-nav"
+            aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-sm border border-border-subtle bg-surface-card text-on-surface transition-colors duration-150 hover:border-primary hover:text-primary lg:hidden"
           >
-            <span>Get in touch</span>
-            <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
+            {mobileOpen ? (
+              <X className="h-5 w-5" strokeWidth={1.75} />
+            ) : (
+              <Menu className="h-5 w-5" strokeWidth={1.75} />
+            )}
           </button>
-        </nav>
-
-        {/* Mobile menu button */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          aria-expanded={mobileOpen}
-          aria-controls="mobile-nav"
-          aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-neutral-200 text-neutral-900 transition-colors hover:border-neutral-400 md:hidden"
-        >
-          {mobileOpen ? (
-            <X className="h-5 w-5" strokeWidth={1.6} />
-          ) : (
-            <Menu className="h-5 w-5" strokeWidth={1.6} />
-          )}
-        </button>
+        </div>
       </div>
 
       {/* Mobile navigation dropdown */}
       {mobileOpen && (
         <nav
           id="mobile-nav"
-          aria-label="Mobile navigation"
-          className="border-t border-neutral-200 bg-white px-5 py-4 md:hidden"
+          aria-label="Mobile Navigation"
+          className="border-t border-border-subtle bg-surface-alt px-6 py-4 lg:hidden"
         >
-          <p className="mb-3 flex items-center gap-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.05em] text-neutral-500">
-            <span className="h-1.5 w-1.5 rounded-full bg-neutral-950" aria-hidden="true" />
-            {PROFILE.availability}
-          </p>
-          <ul className="flex flex-col divide-y divide-neutral-100">
-            {NAV_LINKS.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  onClick={handleLinkClick}
-                  className="block py-3 text-[16px] font-medium text-neutral-800 transition-colors hover:text-neutral-950"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
+          <ul className="flex flex-col divide-y divide-border-subtle">
+            {NAV_LINKS.map((link) => {
+              const isActive = activeId === link.id
+              return (
+                <li key={link.id}>
+                  <a
+                    href={link.href}
+                    onClick={closeMenu}
+                    className={`block py-3 font-label text-[13px] font-semibold uppercase tracking-[0.5px] transition-colors duration-150 ${
+                      isActive ? 'text-primary' : 'text-secondary hover:text-primary'
+                    }`}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              )
+            })}
           </ul>
-          <button
-            type="button"
-            onClick={() => {
-              handleLinkClick()
-              onOpenContact()
-            }}
-            className="mt-4 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-md bg-neutral-950 px-5 py-3 text-[14.5px] font-medium text-white transition-colors hover:bg-neutral-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-950"
-          >
-            <span>Get in touch</span>
-            <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-          </button>
         </nav>
       )}
     </header>

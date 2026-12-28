@@ -78,8 +78,8 @@ export default function HeroSection({ onOpenContact }) {
 
           {/* Right: Integrated Dark Studio Portrait with Neon Lime Corner Accents */}
           <div className="animate-fade-up animate-delay-2 flex justify-center lg:col-span-5 lg:justify-end">
-            <div className="relative w-72 sm:w-80">
-              <div className="relative aspect-[3/4] w-full rounded-sm border border-border-subtle/80 bg-surface">
+            <div className="relative w-72 sm:w-80 lg:w-[340px]">
+              <div className="relative aspect-square w-full rounded-sm border border-border-subtle/80 bg-surface">
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -right-2 -top-2 h-9 w-9 border-r-2 border-t-2 border-primary"

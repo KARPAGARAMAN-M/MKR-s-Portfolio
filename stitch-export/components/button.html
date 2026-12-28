@@ -1,0 +1,75 @@
+<!-- Variant: Primary -->
+<div class="flex flex-wrap items-center gap-gutter-lg">
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase">Default</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-primary text-on-primary border border-primary rounded-xs transition-colors duration-state-change ease-state-change hover:bg-on-surface/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">View My Work</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase">Secondary</span>
+        <!-- COMPONENT: button-secondary -->
+        <button
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          type="button"
+          class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-surface text-on-surface border border-border-subtle rounded-xs transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Download Resume</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase">Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-surface-subtle text-secondary border border-border-subtle rounded-xs cursor-not-allowed"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Unavailable</span>
+        </button>
+      </div>
+    </div>
+
+<!-- Variant: Icon -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Open external link"
+        class="inline-flex items-center justify-center p-gutter-sm bg-surface text-on-surface border border-border-subtle rounded-xs transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+      </button>
+    </div>
+
+<!-- Variant: With Icon -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md bg-surface text-on-surface border border-border-subtle rounded-xs transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Download Resume</span>
+      </button>
+    </div>

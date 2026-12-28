@@ -1,0 +1,63 @@
+{
+  "projectId": "4883427326796116575",
+  "projectName": "projects/4883427326796116575",
+  "title": "Minimal Editorial Developer Portfolio",
+  "designSystemName": "Karpagaraman M — Dark Neon Lime Portfolio",
+  "updateTime": "2026-12-27T13:51:04.146983Z",
+  "screens": [
+    {
+      "id": "node_11080824145031092960",
+      "title": "Karpagaraman M — Portfolio",
+      "deviceType": "DESKTOP",
+      "width": 1280,
+      "height": 3165,
+      "htmlFile": "stitch-export/screens/karpagaraman-m-portfolio.html",
+      "htmlBytes": 871548,
+      "sectionIds": [
+        "tailwind-config",
+        "list-interactive",
+        "button-with-icon",
+        "home",
+        "typography-display",
+        "button-primary",
+        "about",
+        "skills",
+        "projects",
+        "education",
+        "experience",
+        "contact"
+      ]
+    }
+  ],
+  "designSystem": {
+    "markdownFile": "stitch-export/DESIGN.md",
+    "manifestFile": "stitch-export/design-system-manifest.json",
+    "components": [
+      "stitch-export/components/button.html",
+      "stitch-export/components/list.html",
+      "stitch-export/components/typography.html"
+    ]
+  },
+  "thumbnail": {
+    "file": "stitch-export/screenshots/project-thumbnail.png",
+    "mimeType": "image/png",
+    "width": 2560,
+    "height": 1600
+  },
+  "extractedAssets": [
+    {
+      "file": "stitch-export/assets/embedded-asset-1.jpg",
+      "mime": "image/jpeg",
+      "bytes": 433570
+    },
+    {
+      "file": "stitch-export/assets/embedded-asset-2.png",
+      "mime": "image/png",
+      "bytes": 179446
+    }
+  ],
+  "googleFonts": [
+    "Barlow+Condensed:wght@600;700",
+    "Inter:wght@400;500;600;700"
+  ]
+}

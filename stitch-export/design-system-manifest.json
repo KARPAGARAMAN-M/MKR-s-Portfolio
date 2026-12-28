@@ -1,0 +1,321 @@
+{
+  "isGeneratingComponents": false,
+  "version": 1,
+  "source": "harness",
+  "tokens": {
+    "surface": {
+      "dark": {
+        "background": "#0D0D12",
+        "onSurface": "#FFFFFF",
+        "foreground": "#FFFFFF"
+      },
+      "light": {
+        "foreground": "#FFFFFF",
+        "background": "#0D0D12",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "radius": [
+      {
+        "id": "full",
+        "value": "9999px",
+        "name": "full"
+      },
+      {
+        "value": "8px",
+        "id": "lg",
+        "name": "lg"
+      },
+      {
+        "value": "6px",
+        "id": "md",
+        "name": "md"
+      },
+      {
+        "value": "0px",
+        "name": "none",
+        "id": "none"
+      },
+      {
+        "id": "sm",
+        "value": "4px",
+        "name": "sm"
+      },
+      {
+        "value": "2px",
+        "name": "xs",
+        "id": "xs"
+      }
+    ],
+    "type": [
+      {
+        "lineHeight": "26px",
+        "size": "16px",
+        "family": "Inter",
+        "name": "Body LG",
+        "weight": 400,
+        "letterSpacing": "0px",
+        "id": "body-lg"
+      },
+      {
+        "letterSpacing": "0px",
+        "lineHeight": "24px",
+        "weight": 400,
+        "family": "Inter",
+        "size": "15px",
+        "name": "Body MD",
+        "id": "body-md"
+      },
+      {
+        "name": "Body SM",
+        "lineHeight": "20px",
+        "id": "body-sm",
+        "weight": 400,
+        "letterSpacing": "0px",
+        "family": "Inter",
+        "size": "14px"
+      },
+      {
+        "letterSpacing": "-0.5px",
+        "family": "Barlow Condensed",
+        "size": "56px",
+        "weight": 700,
+        "name": "Display Hero",
+        "id": "display-hero",
+        "lineHeight": "60px"
+      },
+      {
+        "id": "headline-lg",
+        "name": "Headline LG",
+        "size": "40px",
+        "family": "Barlow Condensed",
+        "lineHeight": "44px",
+        "letterSpacing": "0.4px",
+        "weight": 700
+      },
+      {
+        "lineHeight": "28px",
+        "weight": 700,
+        "name": "Headline MD",
+        "letterSpacing": "0.2px",
+        "size": "24px",
+        "id": "headline-md",
+        "family": "Barlow Condensed"
+      },
+      {
+        "size": "13px",
+        "weight": 600,
+        "id": "label-lg",
+        "name": "Label LG",
+        "family": "Inter",
+        "letterSpacing": "0.4px",
+        "lineHeight": "18px"
+      },
+      {
+        "name": "Label MD",
+        "letterSpacing": "0.5px",
+        "weight": 500,
+        "size": "12px",
+        "lineHeight": "16px",
+        "family": "Inter",
+        "id": "label-md"
+      },
+      {
+        "letterSpacing": "1.2px",
+        "size": "12px",
+        "family": "Inter",
+        "name": "Label SM",
+        "id": "label-sm",
+        "lineHeight": "14px",
+        "weight": 600
+      },
+      {
+        "size": "18px",
+        "id": "title-lg",
+        "letterSpacing": "-0.2px",
+        "family": "Inter",
+        "lineHeight": "26px",
+        "name": "Title LG",
+        "weight": 600
+      },
+      {
+        "name": "Title MD",
+        "lineHeight": "22px",
+        "id": "title-md",
+        "family": "Inter",
+        "letterSpacing": "0px",
+        "size": "15px",
+        "weight": 600
+      }
+    ],
+    "spacing": [
+      {
+        "value": "24px",
+        "name": "gutter-lg",
+        "id": "gutter-lg"
+      },
+      {
+        "value": "16px",
+        "id": "gutter-md",
+        "name": "gutter-md"
+      },
+      {
+        "value": "8px",
+        "name": "gutter-sm",
+        "id": "gutter-sm"
+      },
+      {
+        "id": "gutter-xl",
+        "value": "32px",
+        "name": "gutter-xl"
+      },
+      {
+        "name": "gutter-xs",
+        "id": "gutter-xs",
+        "value": "4px"
+      },
+      {
+        "name": "page-margin-lg",
+        "value": "48px",
+        "id": "page-margin-lg"
+      },
+      {
+        "name": "page-margin-sm",
+        "id": "page-margin-sm",
+        "value": "24px"
+      },
+      {
+        "id": "section-lg",
+        "value": "80px",
+        "name": "section-lg"
+      },
+      {
+        "id": "section-md",
+        "name": "section-md",
+        "value": "64px"
+      },
+      {
+        "name": "section-sm",
+        "value": "48px",
+        "id": "section-sm"
+      }
+    ],
+    "colors": [
+      {
+        "value": "#292930",
+        "name": "Border Subtle",
+        "id": "border-subtle",
+        "role": "border-subtle"
+      },
+      {
+        "value": "#C6FF00",
+        "foreground": "#0D0D12",
+        "role": "primary",
+        "id": "primary",
+        "name": "Primary"
+      },
+      {
+        "value": "#A5A5AE",
+        "name": "Secondary",
+        "role": "secondary",
+        "id": "secondary"
+      },
+      {
+        "value": "#0D0D12",
+        "foreground": "#FFFFFF",
+        "role": "surface",
+        "id": "surface",
+        "name": "Surface"
+      },
+      {
+        "value": "#111116",
+        "id": "surface-alt",
+        "role": "surface-alt",
+        "name": "Surface Alt"
+      },
+      {
+        "role": "surface-card",
+        "name": "Surface Card",
+        "value": "#15151B",
+        "id": "surface-card"
+      }
+    ]
+  },
+  "identity": {
+    "statement": "Dark near-black (#0D0D12) developer portfolio design system with Neon Lime Green (#C6FF00) accents, condensed uppercase headings, sharp rectangular cards, and thin #292930 borders.",
+    "description": "A sharp, high-contrast dark developer portfolio design system for **Karpagaraman M**, a Computer Science and Engineering student aspiring to become a Java Full Stack Developer. Built on near-black `#0D0D12` and `#111116` surfaces with `#15151B` rectangular cards, `#292930` hairline borders, bold condensed uppercase headings (`Barlow Condensed`), and vibrant **Neon Lime Green** (`#C6FF00`) accents.",
+    "name": "Karpagaraman M — Dark Neon Lime Portfolio",
+    "voice": "- **Tone:** Direct, technical, student-developer authentic. All copy, projects, skills, and links reflect Karpagaraman M's actual background.\n- **Visual Restraint:** Strictly `#0D0D12` / `#111116` / `#15151B` dark surfaces with `#C6FF00` Neon Lime Green accents; no blue, purple, yellow, orange, or gradients."
+  },
+  "components": [
+    {
+      "name": "Button",
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-lg\">\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"font-label text-label-sm text-secondary uppercase\">Default</span>\n        <!-- COMPONENT: button-primary -->\n        <button\n          data-component-id=\"button-primary\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-primary text-on-primary border border-primary rounded-xs transition-colors duration-state-change ease-state-change hover:bg-on-surface/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary\"\n        >\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">View My Work</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"font-label text-label-sm text-secondary uppercase\">Secondary</span>\n        <!-- COMPONENT: button-secondary -->\n        <button\n          data-component-id=\"button-secondary\"\n          data-component-type=\"button\"\n          data-component-variant=\"secondary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-surface text-on-surface border border-border-subtle rounded-xs transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary\"\n        >\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Download Resume</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"font-label text-label-sm text-secondary uppercase\">Disabled</span>\n        <!-- COMPONENT: button-primary-disabled -->\n        <button\n          data-component-id=\"button-primary-disabled\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          disabled\n          class=\"inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-surface-subtle text-secondary border border-border-subtle rounded-xs cursor-not-allowed\"\n        >\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Unavailable</span>\n        </button>\n      </div>\n    </div>",
+          "name": "Primary"
+        },
+        {
+          "name": "Icon",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: button-icon -->\n      <button\n        data-component-id=\"button-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"icon\"\n        type=\"button\"\n        aria-label=\"Open external link\"\n        class=\"inline-flex items-center justify-center p-gutter-sm bg-surface text-on-surface border border-border-subtle rounded-xs transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary\"\n      >\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/></svg>\n      </button>\n    </div>"
+        },
+        {
+          "name": "With Icon",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: button-with-icon -->\n      <button\n        data-component-id=\"button-with-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"with-icon\"\n        type=\"button\"\n        class=\"inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md bg-surface text-on-surface border border-border-subtle rounded-xs transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-subtle focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary\"\n      >\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/></svg>\n        <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Download Resume</span>\n      </button>\n    </div>"
+        }
+      ],
+      "id": "button",
+      "filePath": "components/button.html",
+      "category": "Actions"
+    },
+    {
+      "filePath": "components/list.html",
+      "name": "List",
+      "variants": [
+        {
+          "name": "Single Line",
+          "html": "<div class=\"w-full max-w-md\">\n      <!-- COMPONENT: list-single -->\n      <ul\n        data-component-id=\"list-single\"\n        data-component-type=\"list\"\n        data-component-variant=\"single-line\"\n        class=\"divide-y divide-border-subtle border-y border-border-subtle\"\n      >\n        <li class=\"py-gutter-sm\"><span class=\"font-body text-body-md text-on-surface\" data-design-text-token=\"body-md\">Core Java &amp; OOP</span></li>\n        <li class=\"py-gutter-sm\"><span class=\"font-body text-body-md text-on-surface\" data-design-text-token=\"body-md\">Spring Boot &amp; REST APIs</span></li>\n      </ul>\n    </div>"
+        },
+        {
+          "name": "Two Line",
+          "html": "<div class=\"w-full max-w-lg\">\n      <!-- COMPONENT: list-two-line -->\n      <ul\n        data-component-id=\"list-two-line\"\n        data-component-type=\"list\"\n        data-component-variant=\"two-line\"\n        class=\"divide-y divide-border-subtle border-y border-border-subtle\"\n      >\n        <li class=\"py-gutter-md flex flex-col gap-gutter-xs\">\n          <span class=\"font-title text-title-md text-on-surface\" data-design-text-token=\"title-md\">Aalan Infotech</span>\n          <span class=\"font-body text-body-sm text-secondary\" data-design-text-token=\"body-sm\">MERN Stack Intern · Dec 2025 – Jan 2026</span>\n        </li>\n      </ul>\n    </div>"
+        },
+        {
+          "name": "With Leading Icon",
+          "html": "<div class=\"w-full max-w-md\">\n      <!-- COMPONENT: list-leading-icon -->\n      <ul\n        data-component-id=\"list-leading-icon\"\n        data-component-type=\"list\"\n        data-component-variant=\"with-leading-icon\"\n        class=\"flex flex-wrap gap-gutter-lg\"\n      >\n        <li class=\"inline-flex items-center gap-gutter-sm text-on-surface\">\n          <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg>\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Email</span>\n        </li>\n      </ul>\n    </div>"
+        },
+        {
+          "html": "<div class=\"w-full max-w-md\">\n      <!-- COMPONENT: list-trailing-action -->\n      <ul\n        data-component-id=\"list-trailing-action\"\n        data-component-type=\"list\"\n        data-component-variant=\"with-trailing-action\"\n        class=\"divide-y divide-border-subtle\"\n      >\n        <li class=\"py-gutter-sm flex items-center justify-between gap-gutter-md\">\n          <span class=\"font-label text-label-lg text-on-surface\" data-design-text-token=\"label-lg\">Live Demo</span>\n          <button type=\"button\" aria-label=\"Open live demo\" class=\"text-on-surface hover:text-secondary transition-colors duration-state-change ease-state-change\">\n            <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/></svg>\n          </button>\n        </li>\n      </ul>\n    </div>",
+          "name": "With Trailing Action"
+        },
+        {
+          "name": "Interactive",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-lg\">\n      <!-- COMPONENT: list-interactive -->\n      <nav aria-label=\"Main menu\">\n        <ul\n          data-component-id=\"list-interactive\"\n          data-component-type=\"list\"\n          data-component-variant=\"interactive\"\n          class=\"flex items-center gap-gutter-xl\"\n        >\n          <li>\n            <a href=\"#works\" aria-current=\"page\" class=\"font-label text-label-lg text-on-surface hover:text-secondary transition-colors duration-state-change ease-state-change\">\n              <span data-design-text-token=\"label-lg\">Works</span>\n            </a>\n          </li>\n          <li>\n            <a href=\"#about\" class=\"font-label text-label-lg text-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change\">\n              <span data-design-text-token=\"label-lg\">About</span>\n            </a>\n          </li>\n          <li>\n            <a href=\"#contact\" class=\"font-label text-label-lg text-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change\">\n              <span data-design-text-token=\"label-lg\">Contact</span>\n            </a>\n          </li>\n        </ul>\n      </nav>\n    </div>"
+        }
+      ],
+      "category": "Components",
+      "id": "list"
+    },
+    {
+      "filePath": "components/typography.html",
+      "category": "Components",
+      "variants": [
+        {
+          "name": "Display",
+          "html": "<div class=\"flex flex-col gap-gutter-md\">\n      <!-- COMPONENT: typography-display -->\n      <h1\n        data-component-id=\"typography-display\"\n        data-component-type=\"typography\"\n        data-component-variant=\"display\"\n        data-design-text-token=\"display-hero\"\n        class=\"font-display text-display-hero text-on-surface uppercase tracking-tight\"\n      >JAVA DEVELOPER</h1>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-col gap-gutter-md max-w-prose\">\n      <!-- COMPONENT: typography-body -->\n      <p\n        data-component-id=\"typography-body\"\n        data-component-type=\"typography\"\n        data-component-variant=\"body\"\n        data-design-text-token=\"body-lg\"\n        class=\"font-body text-body-lg text-on-surface\"\n      >Building practical web applications with Java and modern web technologies. Focused on clean code, problem-solving and continuous learning.</p>\n    </div>",
+          "name": "Body"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-lg\">\n      <!-- COMPONENT: typography-label -->\n      <span\n        data-component-id=\"typography-label\"\n        data-component-type=\"typography\"\n        data-component-variant=\"label\"\n        data-design-text-token=\"label-sm\"\n        class=\"font-label text-label-sm text-secondary uppercase\"\n      >SELECTED WORKS</span>\n    </div>",
+          "name": "Label"
+        }
+      ],
+      "name": "Typography",
+      "id": "typography"
+    }
+  ],
+  "designMd": "---\nname: \"Karpagaraman M — Dark Neon Lime Portfolio\"\ndescription: \"Dark near-black (#0D0D12) developer portfolio design system with Neon Lime Green (#C6FF00) accents, condensed uppercase headings, sharp rectangular cards, and thin #292930 borders.\"\n---\n\n## Overview\n\nA sharp, high-contrast dark developer portfolio design system for **Karpagaraman M**, a Computer Science and Engineering student aspiring to become a Java Full Stack Developer. Built on near-black `#0D0D12` and `#111116` surfaces with `#15151B` rectangular cards, `#292930` hairline borders, bold condensed uppercase headings (`Barlow Condensed`), and vibrant **Neon Lime Green** (`#C6FF00`) accents.\n\n## Colors\n\nThe palette pairs near-black backgrounds and dark slate card surfaces with crisp white typography and vibrant Neon Lime Green primary actions and indicators.\n\n- **Primary Accent (`primary`):** `#C6FF00` — Neon Lime Green for primary CTA buttons, highlighted heading words, active nav indicators, icons, and progress bars.\n- **On-Primary (`on-primary`):** `#0D0D12` — Near-black ink on Neon Lime Green buttons for maximum legibility.\n- **Main Background (`surface`):** `#0D0D12` — Near-black primary page ground.\n- **Secondary Background (`surface-alt`):** `#111116` — Alternating section background.\n- **Card Background (`surface-card`):** `#15151B` — Dark rectangular card and panel surface.\n- **Main Text (`on-surface`):** `#FFFFFF` — Pure white for headings and primary copy.\n- **Secondary Text (`secondary`):** `#A5A5AE` — Cool neutral gray for supporting text, metadata, and descriptions.\n- **Borders (`border-subtle`):** `#292930` — Subtle dark-gray 1px borders for cards, buttons, and dividers.\n\n```yaml\ncolors:\n  primary: \"#C6FF00\"\n  on-primary: \"#0D0D12\"\n  surface: \"#0D0D12\"\n  surface-alt: \"#111116\"\n  surface-card: \"#15151B\"\n  on-surface: \"#FFFFFF\"\n  secondary: \"#A5A5AE\"\n  border-subtle: \"#292930\"\n```\n\n## Typography\n\n**Barlow Condensed** (bold, uppercase) drives display and section headlines for a condensed technical aesthetic, paired with **Inter** across titles, body copy, and labels for clean readability.\n\nIcons: Inline Lucide-style SVG icons only (1.5px–1.75px stroke width, consistent `16px`–`18px` size). Do not load or use Material Symbols.\n\n```yaml\ntypography:\n  display-hero:\n    fontFamily: \"Barlow Condensed\"\n    fontSize: 56px\n    fontWeight: 700\n    lineHeight: 60px\n    letterSpacing: -0.5px\n  display-hero-mobile:\n    fontFamily: \"Barlow Condensed\"\n    fontSize: 38px\n    fontWeight: 700\n    lineHeight: 42px\n    letterSpacing: -0.3px\n  headline-lg:\n    fontFamily: \"Barlow Condensed\"\n    fontSize: 40px\n    fontWeight: 700\n    lineHeight: 44px\n    letterSpacing: 0.4px\n  headline-lg-mobile:\n    fontFamily: \"Barlow Condensed\"\n    fontSize: 30px\n    fontWeight: 700\n    lineHeight: 34px\n    letterSpacing: 0.2px\n  headline-md:\n    fontFamily: \"Barlow Condensed\"\n    fontSize: 24px\n    fontWeight: 700\n    lineHeight: 28px\n    letterSpacing: 0.2px\n  title-lg:\n    fontFamily: \"Inter\"\n    fontSize: 18px\n    fontWeight: 600\n    lineHeight: 26px\n    letterSpacing: -0.2px\n  title-md:\n    fontFamily: \"Inter\"\n    fontSize: 15px\n    fontWeight: 600\n    lineHeight: 22px\n    letterSpacing: 0px\n  body-lg:\n    fontFamily: \"Inter\"\n    fontSize: 16px\n    fontWeight: 400\n    lineHeight: 26px\n    letterSpacing: 0px\n  body-md:\n    fontFamily: \"Inter\"\n    fontSize: 15px\n    fontWeight: 400\n    lineHeight: 24px\n    letterSpacing: 0px\n  body-sm:\n    fontFamily: \"Inter\"\n    fontSize: 14px\n    fontWeight: 400\n    lineHeight: 20px\n    letterSpacing: 0px\n  label-lg:\n    fontFamily: \"Inter\"\n    fontSize: 13px\n    fontWeight: 600\n    lineHeight: 18px\n    letterSpacing: 0.4px\n  label-md:\n    fontFamily: \"Inter\"\n    fontSize: 12px\n    fontWeight: 500\n    lineHeight: 16px\n    letterSpacing: 0.5px\n  label-sm:\n    fontFamily: \"Inter\"\n    fontSize: 12px\n    fontWeight: 600\n    lineHeight: 14px\n    letterSpacing: 1.2px\n```\n\n## Layout & Spacing\n\nA **12-column Fixed-Max-Width Grid** (`1152px` / `max-w-6xl`) with `24px` mobile and `48px` desktop horizontal margins. Sections alternate cleanly between `#0D0D12` and `#111116` with `48px`–`64px` vertical padding and subtle section numbers (`01`, `02`, `03`, `04`, `05`).\n\n```yaml\nspacing:\n  gutter-xs: 4px\n  gutter-sm: 8px\n  gutter-md: 16px\n  gutter-lg: 24px\n  gutter-xl: 32px\n  section-sm: 48px\n  section-md: 64px\n  section-lg: 80px\n  page-margin-sm: 24px\n  page-margin-lg: 48px\n```\n\n## Elevation & Depth\n\nSharp rectangular dark cards (`#15151B`) sit on `#0D0D12` or `#111116` grounds with thin `1px` `#292930` borders and minimal shadows. No gradients, no glassmorphism, and no unrelated accent colors.\n\n## Shapes\n\nSharp, clean rectangular geometry (`2px`–`4px`) for cards, buttons, and panels, with `9999px` (`full`) reserved only for status dots and progress bar tracks.\n\n```yaml\nrounded:\n  none: 0px\n  xs: 2px\n  sm: 4px\n  md: 6px\n  lg: 8px\n  full: 9999px\n```\n\n## Motion & Micro-interaction\n\nCrisp `150ms` transitions on hover and focus states (`color`, `background-color`, `border-color`).\n\n```yaml\nmotion:\n  state-change:\n    duration: 150ms\n    delay: 0ms\n    timingFunction: ease-out\n```\n\n## Voice & Content Strategy\n\n- **Tone:** Direct, technical, student-developer authentic. All copy, projects, skills, and links reflect Karpagaraman M's actual background.\n- **Visual Restraint:** Strictly `#0D0D12` / `#111116` / `#15151B` dark surfaces with `#C6FF00` Neon Lime Green accents; no blue, purple, yellow, orange, or gradients.\n\n## Components\n\nComponent implementations live as individual HTML sticker sheet files in `components/`.\n\n- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`\n- **List** → `@components/list.html` — `list-single`, `list-two-line`, `list-leading-icon`, `list-trailing-action`, `list-interactive`, `list-interactive-2`\n- **Typography** → `@components/typography.html` — `typography-display`, `typography-body`, `typography-label`\n\n## Do's and Don'ts\n\n- **Do** use `#C6FF00` Neon Lime Green for primary CTA buttons, highlighted heading words, active nav states, icons, and progress bars.\n- **Do** use `#15151B` rectangular cards with `1px` `#292930` borders on `#0D0D12` and `#111116` grounds.\n- **Do** preserve Karpagaraman M's actual portrait, college crest, projects, internships (Aalan Infotech, Imagecon India), and contact links.\n- **Don't** use blue, purple, yellow, orange, gradients, glassmorphism, or fabricated metrics/companies (never Corizo).\n"
+}
